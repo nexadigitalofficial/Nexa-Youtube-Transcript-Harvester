@@ -1,0 +1,413 @@
+Başlık
+Kuantum Bilgisayarlar Gelecekten Bilgi mi Alıyor?
+
+URL
+https://www.youtube.com/watch?v=PGvN4j8t4Lg
+
+Video ID
+PGvN4j8t4Lg
+
+Yayın Tarihi
+bilinmiyor
+
+Transkript
+[Müzik]
+Bilgisayarınızda çok önemli bir dosya
+var ama Windows'un açılış şifresini
+unuttunuz. Ne
+yapardınız? Çoğumuzun aklına ilk olarak
+e-postayla sıfırlama yöntemi gelir.
+Tabii başka yöntemler de var ama eğer
+email adresiniz bilgisayara tanımlı
+değilse dosyayı kurtarabilmenizin tek
+bir yolu kalıyor. Tüm kombinasyonları
+tek tek denemek. Biliyorum çılgınca bir
+fikir bu. Ayrıca hiç de mantıklı değil.
+Çünkü klasik bir bilgisayarla bu
+denemeler binlerce yıl
+sürebilir. Ama elinizde bir kuantum
+bilgisayar olsaydı sanki geleceği
+görüyormuş gibi
+davranabilirdi. Yani gelecekten geçmişe
+bilgi taşıyormuş gibi yapabilirdi ve bu
+sayede hiçbir kombinasyonu denemeden
+saniyeler içerisinde şifrenizi
+[Müzik]
+bulabilirdi. Peki ama bir bilgisayar
+nasıl olur da gelecekten bilgi alabilir?
+Kulağa bilim kurgu gibi geliyor. Hiç
+hesaplama yapmıyor mu bu cihazlar?
+Sihirli değrenk mi var ellerinde?
+Elbette tam olarak öyle değil. Kuantum
+bilgisayarlar da hesap yapıyor ama bir
+klasik bilgisayar gibi tek ihtimalleri
+denemiyor. Tüm olasılıkları aynı anda
+değerlendiriyor ve yanlış cevaplar adeta
+yok sayılıyor. Doğru cevaplar öne
+çıkıyor. Kuantum sistem sanki onları en
+baştan seçmiş gibi davranıyor. Nasıl
+yani? Cevabı önceden mi biliyor bu
+bilgisayarlar? Bu sizce de çok kafa
+karıştırıcı değil mi? İnsanın zamanla
+ilişkisini yeniden düşünmesine yol
+açacak kadar tuhaf bir durum bu. Ama bu
+konuyla ilgili öyle deneyler, öyle
+bulgular var ki ben gerçekten
+araştırırken inanmakta zorlandım. Eminim
+birazdan siz de aynı hisleri
+yaşayacaksınız. Ama o deneylere geçmeden
+önce size kuantum bilgisayarlarla klasik
+bilgisayarları ayıran iki temel
+özellikten bahsedeyim. Klasik
+bilgisayarların temel birimi bit.
+Quantum bilgisayarlarınısa QBIT. Klasik
+bilgisayarlarda her bit yalnızca iki
+değerden birini alabilir. Ya 0 ya da 1
+olabilir. Yani sistemin dili çok net.
+Açık ya da kapalı, siyah ya da beyaz. Bu
+yüzden bir klasik bilgisayar bir şifreyi
+denemek için her ihtimali tek kontrol
+etmek zorunda. Ama kuantum
+bilgisayarlarda iş değişiyor. Kübitler
+aynı anda hem 0 hem 1 olabiliyor. Sanki
+havaya atılmış ve henüz yere düşmemiş
+bir para gibi. Yani yazı mı tura mı hala
+belirsiz. İşte o belirsizlik hali ona eş
+zamanlı düşünme yeteneği kazandırıyor.
+Bu yeteneğin adı süperzisyon. Geçtiğimiz
+haftalarda hazırladığım kuantum zihin
+teorisi videosunda bundan detaylıca
+bahsetmiştim. İzlemeyenler o videoya da
+göz atabilirler. İşte bu özelliği
+sayesinde kuantum bilgisayarlar aynı
+anda milyonlarca kombinasyonu zihninde
+tutabiliyor. Şimdi kafanızda oturması
+için günlük hayattan daha somut bir
+örnek vereyim. Diyelim ki karanlık bir
+odaya girdiniz. Klasik bir bilgisayar bu
+odaya her seferinde tek bir el feneriyle
+bakar. Ama kuantum bilgisayar odayı bir
+anda tamamen aydınlatır. Tüm ihtimalleri
+aynı anda görür. Şimdi iki temel fark
+demiştik ya. Birincisi bu. İkincisi ise
+kuantum dolanıklık. İki kübit birbirine
+öyle bir bağlanıyor ki aralarında ışık
+yılı olsa bile biri etkilenince diğeri
+de aynı anda tepki veriyor. Dolanık iki
+kuantum parçacığın arasında sanki
+görünmez bir bağ var. Hatta Albert
+Einstein buna zamanında hayaletimsi etki
+demişti. İşte bu iki özellik yani süper
+pozisyon ve dolanıklık sayesinde kuantum
+bilgisayarlar klasik bilgisayarlardan
+çok daha hızlı işlem yapabiliyor. Bu hız
+farkı 2019 yılında Google'ın kuantum
+üstünlüğü deneyiyle ilk kez net bir
+şekilde gözlemlendi. 53 kübitlik bir
+kuantum işlemci klasik bir bilgisayarın
+10.000 yılda yapacağı işlemi sadece 200
+saniyede tamamladı. Neredeyse 3
+dakikada. Ama kuantum bilgisayarlardaki
+tuhaflık sadece hızla ilgili değil. Bazı
+deneylerde gözlenen şeyler bunun zamanın
+yönüyle de bir ilgisi olabileceğini
+düşündürüyor. Sanki kuantum
+bilgisayarlar geleceği daha hızlı
+görmekle kalmıyor, geçmişe de müdahale
+edebiliyor. 2019'da bilim insanları öyle
+bir deney yaptı ki kuantum
+bilgisayarların zamanla ilişkisi yeniden
+sorgulandı. Moskova Fizik ve Teknoloji
+Enstitüsünden bir ekip IBM'in kuantum
+bilgisayarını kullanarak bir kuantum
+sistemin zamanını geri sarmayı denedi ve
+evet başardılar. Deneyde bir yapay atom
+yani kuantum kübit kullanıldı. Amaç
+kübitin kuantum durumunu geçmişteki
+halinde döndürmekti. Çok kısa bir zaman
+aralığında milyonda bir saniye kadar
+geriye gittiler. Deneyde kuantum sistemi
+üzerinde bilinçli bir hata uygulandı.
+Ardından geri sarma işlemi yapılarak
+sistemin eski haline denendi ve
+bu %85 doğrulukla başarılı oldu. Şimdi
+böyle zamanı geri sarma falan deyince
+sanki bilim kurgu filminden bir sahneyi
+anlatmışım gibi hissettim ama bakın bu
+ne anlama geliyor. Kuantum sistem
+normalde ileriye gitmesi gereken bir
+hesaplama sürecinde geçmişteki halinde
+geri dönmüş gibi davranıyor. Bu fizik
+tarihinde çok sıra dışı bir durum. Çünkü
+klasik fizik bize ne diyordu? Zamanın
+oku tek yönlüdür. Geçmiş geçmişte kaldı.
+Artık geri döndürülemez. Yani zaman hep
+ileriye doğru akar. Ama bu deney atom
+altı düzeyde bu kralı yerle bir ediyor.
+Evet, çok kısa bir zaman aralığından
+bahsediyoruz ve evet bu gerçek hayatta
+zaman yolculuğu anlamına gelmiyor belki
+ama bilim insanları ilk kez bir kuantum
+sistemi geçmişteki haline döndürmeyi
+başardı.
+Zamanın yönü kısa süreliğine de olsa
+geri çevrildi. Bu da bize şunu
+düşündürüyor. Kuantum bilgisayarlar
+belki de hesaplama yaparken geçmiş ve
+gelecekle aynı anda bağlantı
+kurabiliyorlar. Şimdi videonun başındaki
+şifre örneği herhalde daha net
+oturmuştur kafanızda, değil mi? Peki bir
+kuantum parçacığı geleceğe giderek
+oradan geçmişteki haliyle etkileşime
+girebilir mi? Yani zaman gerçekten düz
+bir çizgi gibi hep ileri mi akıyor yoksa
+bazı durumlarda kendi üzerine kıvrılıp
+bir döngü mü oluşturuyor? Biz zamanı hep
+nasıl hayal ettik? Geçmiş, şimdi ve
+gelecek. Ama kuantum dünyasında bu üç
+zaman noktası da birbiriyle bağlantılı.
+Hatta bazen iç içe geçen olasılıklar
+ağına dönüşüyor. Bu da bizi şöyle bir
+sonuca götürüyor. Belki de zaman
+dediğimiz şey hiç akmıyor. Sadece biz
+aktığını düşünüyoruz. Yani zaman bir
+yanılsama olabilir. Şimdi bu konularla
+ilgili inanılmaz deneyler var demiştim
+ya. Bakın bir tanesi de 2014 yılında
+yapıldı. Avustralya'daki Queensland
+Üniversitesi'nde yapılan bir deneyde
+bilim insanları zaman döngüsü fikrini
+laboratuvar ortamında simüle etmeyi
+başardılar. Fizikçiler şunu merak etti.
+Acaba bir parçacık gelecekteki haliyle
+geçmişteki hali arasında bir iletişim
+kurabilir mi? Yani kuantum düzeyde bazı
+bilgiler zamanın yönünü esnetebilir mi?
+Deneyde iki kuantum parçacığı yani iki
+foton kullanıldı. Bu iki parçacık
+kuantum dolanıklıkla birbirine bağlandı.
+Daha sonra bilim insanları bu
+fotonlardan biri üzerinde nasıl bir
+ölçüm yapacaklarına deney sırasında
+karar verdiler. Bunun sonucunda tuhaf
+bir şey gözlemlediler. Yapılan ölçüm
+diğer fotonun geçmişte nasıl davranması
+gerektiğini belirlemiş gibi görünüyordu.
+Ama bu nasıl olabilir? Normalde hiçbir
+şey geçmişi etkileyemez ki. Bu
+nedensellik ilkesine aykırı. Yani
+normalde sebep sonuçtan önce gelir ama
+burada tam tersi bir durum var.
+Gelecekte yapılan bir seçim geçmişi
+şekillendiriyor gibi görünüyor.
+Kavraması biraz zor gelebilir ama bunu
+günlük hayattan somut bir örnekle
+anlatayım. Diyelim ki bir arkadaşınız
+bir tünelin iki kapısından birine
+giriyor ama öyle hızlı gidiyor ki
+hangisinden girdiğini göremiyorsunuz.
+Bunun üzerine tünele bir kamera
+yerleştirmeye karar veriyorsunuz. Ama
+işin garip yanı şu. Eğer kamerayı
+açarsanız arkadaşınız başından beri tek
+bir kapıdan geçmiş gibi davranıyor. Ama
+kamera açık değilse sanki her iki
+kapıdan aynı anda geçmiş gibi oluyor.
+Yani siz nasıl bir ölçüm yapacağınıza
+karar verdiğinizde onun ne yaptığı da bu
+karara göre değişmiş gibi görünüyor.
+Yani sanki gelecekteki bir karar geçmişi
+etkiliyor. Bu deneyde işte bu fikri iki
+foton arasında kurulan kuantum
+dolanıklık yoluyla test etti. Atom altı
+dünyada gözlem geçmişi etkiliyor. Evet,
+bu daha önce biliniyordu. Fizikçi John
+Willer 1970'lerde bilim dünyasını sarsan
+şöyle bir teori ortaya atmıştı. Bir
+parçacığın geçmişte dalga mı yoksa
+parçacık gibi mi davrandığını gelecekte
+yaptığımız gözlem
+belirleyebilir. Yaklaşık 40 yıl sonra
+Biller'ın önerdiği düşünce deneyi 2007
+yılında pratikte ilk kez doğrulandı.
+Fransa'da bir laboratuvarda yapılan
+deney şunu ortaya koydu. Foton gözlem
+yapılırsa parçacık, gözlem yapılmazsa
+dalga gibi davranıyor. Ancak 2014'teki
+deneyde sadece gözlemin geçmişi
+etkilediği ortaya çıkmadı. Bir
+parçacığın gelecekteki halinin
+geçmişteki haliyle etkileşime girdiği
+tespit edildi. Yani sadece gözlem değil
+karar da geçmiş üzerinde etkili oluyor
+ve bu deney yalnızca zamanın yürünü
+sorgulatmadı. Neden sonuç ilişkisini de
+tartışmalı hale getirdi? Peki tüm bunlar
+ne anlama geliyor? Bir kuantum
+bilgisayar bu tuhaflığı nasıl
+kullanıyor? Bizim unuttuğumuz ve
+milyonlarca kombinasyondan oluşan o
+şifreyi nasıl oluyor da saniyeler
+içerisinde bulabiliyor? Kuantum
+bilgisayarların bazı algoritmalarında
+kullanılan bir teknik var. Post
+selection yani Türkçe adıyla sonuç
+seçimi. Hani kuantum bilgisayarlar aynı
+anda tüm olasılıkları değerlendiriyor
+demiştik ya. İşte bu teknikte doğru
+cevaba çıkmayan yollar sistem tarafından
+adeta yok sayılıyor. Geriye sadece doğru
+cevaba giden tek bir yol kalıyor. Bu da
+sistemin sanki gelecekte cevabı zaten
+biliyormuş gibi davranmasına yol açıyor.
+Süper pozisyon neydi? Tüm ihtimalleri
+aynı anda görmek. Post selection'da o
+ihtimallerden en doğru olanı seçmek ve
+diğerlerini hiç olmamış gibi yok saymak
+anlamına geliyor. Bunu şöyle
+örneklendirebiliriz.
+Diyelim ki önünüzde dev bir labirent
+var. Klasik bir bilgisayar ne yapar? Her
+yolu tek dener. Şifre örneğini
+hatırlayın. Orada da tüm kombinasyonları
+deniyordu. Buradaysa hangi çıkmaz sokağa
+gireceğini bilmeden ilerliyor. Ama
+kuantum bilgisayar tüm yolları aynı anda
+deniyor. Sadece çıkışa ulaşan yolu sanki
+hep oradaymış gibi seçiyor. Diğer tüm
+yollar sanki hiç var olmamış gibi
+davranıyor. Yani klasik bilgisayarlar
+cevabı bulmak için zaman harcıyor.
+Kuantum bilgisayarlardaya tüm cevaplar
+zaten var. Sadece doğru olanı seçmesi
+gerekiyor. Şimdi benim aklıma başka bir
+soru daha geliyor. Kuantum bilgisayarlar
+acaba gelecekte insan zihninin çalışma
+şeklini değiştirebilir mi? Karar verme
+süreçlerimizi ve hatta gerçeklik
+konusundaki kavrayışımızı bile
+etkileyebilir mi? İnsan olarak hepimiz
+genellikle belirsizlikten korkuyoruz.
+Bununla baş edemediğimiz zaman ne
+yapıyoruz? Acele kararlar veriyoruz.
+Oysa bazı durumlarda seçenekleri
+olgunlaştırmak, zıt fikirleri aynı anda
+değerlendirebilmek çok daha sağlıklı
+kararlar almamızı sağlayabilir. Tıpkı
+kuantum dünyasındaki süper pozisyonun
+karşılığı gibi. Kuantum bilgisayarlar
+belki bize gelecekte yeni bir düşünme
+biçimi öğretecek, zihinsel esneklik
+sağlayacak. Belki de hepimiz kuantum
+zihin ya da kuantum sezgi adı verilen
+yeni kavramlarla tanışacağız. Peki bu
+kuantum düşünme biçimi yalnızca
+insanları mı etkileyecek? Malumunuz şu
+sıralar sadece insan zekasını
+konuşmuyoruz. Hayatımızın hemen hemen
+her alanına giren bir zeka daha var.
+Yapay zeka. Kuantum bilgisayarların
+yapay zekayla birleşmesi zekanın
+evrimini farklı bir seviyeye
+taşıyabilir. Bugün kullandığımız yapay
+zeka sistemleri hala klasik
+bilgisayarlara bağlı. Yani tüm kararlar
+eninde sonunda birler ve sıfırlar
+üzerinden veriliyor. Ama kuantumla yapay
+zeka birleşirse bu sınırlar ortadan
+kalkabilir. Klasik yapay zekadan
+günümüzde hepimiz çok faydalanıyoruz.
+Çoğu zaman mantıklı, yaratıcı çözümler
+sunuyor. Ama kuantum yapay zeka
+ihtimallerle çalışacak. Aynı anda
+milyonlarca sonucu
+değerlendirebilecek ve belki de en
+doğruyu değil en anlamlı cevabı seçecek.
+Örneğin yapay zeka bugün zaten teşhis
+koymakta ve verileri analiz etmekte çok
+başarılı. Ama kuantum bilgisayarla
+çalışan bir yapay zeka modeli çok daha
+fazlasını yapabilir. Mesela bir doktor
+hastanın tüm tedavi seçeneklerini aynı
+anda
+değerlendirebilir. Üstelik sadece en
+etkili tedavi yöntemini bulmakta kalmaz.
+Yan etkisi en az olan, en hızlı sonuç
+veren ve en uygun maliyetli seçeneği de
+göz önünde bulundurur. Bugün hala
+sınırlı kapasitede olsalar da kuantum
+bilgisayarlar ilaç keşfi gibi alanlarda
+test edilmeye başlandı. Bazı büyük ilaç
+firmaları kuantum algoritmalarla yeni
+molekülleri anlamaya çalışıyor. Şimdilik
+küçük adımlar atılıyor ama gelecekte
+devrim niteliğinde gelişmeler olabilir.
+Google kuantum adını verdiği
+laboratuvarında klasik yapay zeka
+modellerini kuantum algoritmalarla
+birleştirmeye çalışıyor. Ancak dediğim
+gibi henüz yolun başındayız. Hatta bazı
+bilim insanları bu cihazların pratikte
+asla işe yaramayacağını düşünüyor. Çünkü
+ortam koşulları çok hassas ve hataya çok
+açık. Ama uçma fikri de yüzyıllarca
+imkansız görülmüştü. Hatırlatayım.
+İçinde bulunduğumuz dönemde kuantum
+bilgisayarları için de benzer bir işikte
+olabiliriz. Bugün hayal gibi görünen
+şeyler yarının yeni normaline
+dönüşebilir. Tıpkı bir zamanlar hayal
+bile edemediğimiz şeyleri şu an yapay
+zeka sayesinde gerçekleştirdiğimiz gibi
+yapay zekayla yeni bir çağ başladı. Yani
+insan ve yapay zeka ortaklığı artırılmış
+zekaya dönüşüyor. Kuantum yapay zeka
+çağı geldiğinde ise artık bu ortaklık
+belki de sadece hız ve verimi
+artırmayacak. Düşüncenin kendisini
+dönüştürecek. Bazıları bu dönüşümü
+extended consciousness yani
+genişletilmiş zihin olarak tanımlıyor.
+Artık kendi sınırlarımızı kabul edip bu
+makinelerle birlikte düşünmeyi
+öğreniyoruz. Nasıl teleskopla uzayın
+derinliklerini görebiliyorsak, kuantum
+yapay zekayla da zihin dünyamızın
+derinliklerine gidebiliriz. Günümüzde
+artık siyah beyaz düşünce biçimi işe
+yaramıyor. Belki bugün yaşadığımız
+kutuplaşmalar da bundan kaynaklanıyor.
+Her konuda böyle. Artık herkes sadece
+kendi fikrinin doğru olduğuna inanıyor.
+Farklı bakış açılarını görmüyoruz,
+duymuyoruz. Hatta tahammül bile
+edemiyoruz. Oysa hayatın içinde gri
+noktalar da var. O yüzden her ihtimale
+açık olmak gerek. Bu hedefsiz kalmak
+demek değil. Yanlış anlaşılmasın.
+Belirsizlik içinde ilerleyebilme
+cesareti demek. Tıpkı bir kuantum
+parçacığı gibi. Ölçülene kadar her
+olasılığı açık tutan ama gerektiğinde
+yön seçebilen bir zihin. Bugün hepimiz
+kesinlik arıyoruz. Doğru karar hangisi?
+Hangi bilgiye güvenebilirim? Hangi yol
+daha mantıklı? Ama hayat bu kadar
+çizgisel değil arkadaşlar. Bilgi çoğaldı
+ama güven azaldı. Kararlar çoğaldı ama
+netlik giderek kayboldu. Tıpkı kuantum
+dünyası gibi. Belki de artık yeni bir
+zeka biçimine ihtiyacımız var. İnsanlık
+daha önce de büyük kırılmalar yaşadı.
+Zihin yapımız her teknolojik devrimde
+birlikte yeniden şekillendi. Yazının
+icadı hafıza biçimimizi değiştirdi.
+Matbaa bilgiyi çoğaltma hızımızı
+arttırdı. İnternet bilgiye erişimi
+hızlandırdı. Yapay zeka düşünme
+şeklimizi dönüştürmeye başladı. Şimdi
+sırada çok daha büyük bir adım var.
+Kuantum yapay zeka. İşte bu bize
+belirsizlik karşısında yepyeni bir
+zihinsel esneklik kazandırabilir.

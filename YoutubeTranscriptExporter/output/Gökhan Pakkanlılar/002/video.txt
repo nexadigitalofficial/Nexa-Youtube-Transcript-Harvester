@@ -1,0 +1,364 @@
+Başlık
+Is the Human Era in Science Coming to an End?
+
+URL
+https://www.youtube.com/watch?v=ku0JqRYarzE
+
+Video ID
+ku0JqRYarzE
+
+Yayın Tarihi
+bilinmiyor
+
+Transkript
+Bir bilim insanı düşünün. Hiç uyumuyor.
+Sabah akşam aralıksız çalışıyor. Kısa
+sürede binlerce sayfalık veriyi analiz
+ediyor. Matematikte 80 yıldır doğru
+sanılan bir varsayımı tek hamlede
+çürütebiliyor. Astronomide gözden kaçan
+yüzlerce kozmik nesneyi tespit ediyor.
+Tıpta kanserin izlerini tanıdan yıllar
+önce yakalayabiliyor. Ama bu bildiğimiz
+anlamda bir bilim insanı değil. Hatta
+insan bile değil. Yapay zeka. Biliyorum
+yorulduk, sıkıldık. Instagram'da
+kaydırırken, X'te gezinirken, haber
+sitelerine bakarken günde en az bir kere
+yapay zeka haberine maruz kalıyoruz. E
+bir noktadan sonra her şey
+sıradanlaşıyor. Yeni bir model mi çıktı?
+Bakıp geçiyoruz. Yeni bir özellik mi
+geldi? Artık çok şaşırmıyoruz ama bilim
+söz konusu olduğunda orada bir durmak
+lazım. Ben de o yüzden bu videoyu yapmak
+istedim. Çünkü yapay zeka yavaş yavaş
+bilimsel keşiflerin içine girmeye
+başladı. Peki bu ne anlama geliyor?
+Sadece bilim insanına yardım eden bir
+araçtan mı söz ediyoruz yoksa gerçekten
+bilim üretmeye başlayan bir sistemden
+mi? Bu sorudan önce küçük ama önemli bir
+ayrım yapmamız gerekiyor. Çünkü bilim
+dediğimiz şey sadece cevap üretmek değil
+arkadaşlar. O cevaba hangi yoldan
+ulaştığınızda önemli. Bilim kabaca şöyle
+işler. Önce bir şey fark ederiz. Bir
+gözlem yaparız. Sonra bir hipotez ortaya
+atarız. Yani bir varsayımda bulunuruz.
+Ardından bunu deneyle ya da ölçümle test
+ederiz ve sonunda eğer sonuçlar
+tutarlıysa onu daha büyük bir
+açıklamanın içine yerleştiririz. Ben
+buna bir isim de verdim. Bilimin [müzik]
+keşif motoru sadece yeni şeyler bulmak
+için değil. Bu arada kendimizi
+kandırmamak için de böyle bir motora
+ihtiyacımız [müzik] var. Çünkü insan
+zihni her şeyi anlamlandırmaya çalışır.
+Maalesef böyle programlanmış beynimiz,
+[müzik]
+zihnimiz. Gökyüzünde tarif edemediği bir
+cisim görsün. Anında uzay gemisi
+zanneder. Bulutlardaki desenleri insan
+yüzüne benzetir. Birbiriyle hiç ilgisi
+olmayan olaylar arasında neden sonuç
+ilişkisi kurar? O yüzden bilimde doğru
+soruyu sormak en az cevap üretmek kadar
+önemli. Ben bu kanalda sık sık buna
+dikkat [müzik] çekmeye çalışıyorum.
+Çünkü doğru soru nereye bakacağımızı
+değiştirir. Bakışımız değiştiğinde
+[müzik]
+göreceğimiz şey de değişir. İşte yapay
+zeka destekli bilimsel çalışmalar bu
+yüzden önemli. Çünkü artık bazı modeller
+sadece sorularımıza cevap vermiyor.
+[müzik] Hangi veriye odaklanmamız
+gerektiğini gösteriyor. Yani artık bu
+motorun tamamen dışında duran bir
+araçtan bahsetmiyoruz. Yapay zeka bazı
+dişlilere temas etmeye başladı. Bunun
+son örneğini matematikte gördük. Open
+AI'ın bir yapay zeka modeli
+matematikçilerin 80 yıldır doğru sandığı
+bir varsayımı çürüttü. 20. yüzyılın en
+önemli matematikçilerinden Paul Erdöş'ün
+1940'larda ortaya attığı birim uzaklık
+problemine yeni bir çözüm önerisi
+getirdi. Peki nasıl bir problemden
+bahsediyoruz? Bunu karmaşık formüllere
+girmeden çok basit anlatmaya çalışayım.
+Önünüzde boş bir kağıt var. Bu kağıdın
+üzerine noktalar koyun. Sonra da şu
+soruyu sorun. Bu noktalar arasında
+birbirine tam bir birim uzaklıkta olan
+en fazla kaç çift oluşturabilirim?
+[müzik] Yani mesele sadece kağıda çok
+fazla nokta koymak değil. O noktaları en
+fazla bağlantıyı verecek şekilde
+yerleştirmek. [müzik] Uzun süre
+sezgilerimiz bize şunu söylüyordu.
+Noktaları kareli bir defter sayfası gibi
+düzenli yerleştirirsek en iyi sonucu
+elde ederiz. Çünkü kareli ızgarada her
+şey düzenlidir. Noktalar simetriktir.
+Birçok nokta arasında tam bir birimlik
+bağlantı kurabilirsiniz. Bu yüzden
+matematikçiler uzun süre en ideal şeklin
+böyle bir yapı olduğunu düşündü. Ama
+Openha modeli burada başka bir şey
+gösterdi. Kareli ızgaranın dışına çıkan
+daha karmaşık bir yapı önerdi. Bu yeni
+düzende bazı noktalar kareli ızgaraya
+göre daha fazla noktayla tam bir
+birimlik bağlantı kurabiliyor. Bu neye
+benziyor biliyor musunuz? Yıllardır
+herkes en iyi şehir planının kareli
+sokakları olduğunu varsayıyor. Sonra
+biri geliyor ve ilk bakışta daha
+karmaşık görünen başka bir plan çiziyor.
+Ama ölçtüğünüzde bir bakıyorsunuz o
+karmaşık planın içinde belirli
+mesafedeki bağlantılar daha fazla. İşte
+yapay zekada bu problemde alışılmış
+düzenin dışında başka bir düzenin mümkün
+olduğunu gösterdi. O yüzden bu matematik
+problemi öyle sıradan bir örnek değil.
+>> [müzik]
+>> Çünkü burada yapay zeka sadece veri
+tarayan bir sistem gibi davranmıyor.
+Dikkat ederseniz aynı probleme başka bir
+açıdan bakmamızı sağlıyor. [müzik] Tabii
+bu sonuç daha sonra matematikçiler
+tarafından kontrol edildi. Open AI da
+kendi açıklamasında bunu özellikle
+vurguluyor. Yani yapay zeka burada yeni
+bir yol gösterdi ama o yolun
+matematiksel olarak sağlam olup olmadığı
+yine insan tarafından test edildi.
+[müzik] Bence burada dikkat çekici olan
+şey şu: Yapay zeka hazır bir cevap
+vermedi. matematikçilerin uzun zamandır
+üzerinde durduğu bir probleme farklı bir
+yol önerdi. Bilimde önemli olan şey de
+bu değil mi? Zaten aynı yere bakarsınız
+ama farklı bir sonuç görürsünüz. Bu
+bazen bir matematik probleminde olur.
+Bazen de milyonlarca ışık yılı uzakta
+gökyüzünde kendini gösterir. Yapay zeka
+teknolojisi Hubble'ın yıllardır
+biriktirdiği gökyüzü arşivlerinde de
+bizi şaşırttı. Bilim insanlarının
+gözünden kaçan bazı tuhaf ayrıntıları
+işaretledi. Hubble uzay teleskobu
+yıllardır evrene bakıyor. Galaksiler,
+yıldız kümeleri, kozmik toz bulutları,
+ortada devasa bir görsel arşiv var ve
+bunların hepsini tek tek incelemek
+neredeyse imkansız. Fakat Avrupa Uzay
+Ajansı araştırmacılarının geliştirdiği
+Anomali Match adlı yapay zeka aracı bunu
+başardı. Hem de çok kısa bir sürede.
+Arşivdeki yaklaşık 100 milyonluk görüntü
+kesitini sadece 2,5 günde taradı.
+yaklaşık 1400 sıra dışı kozmik nesne
+adayını işaretledi. Bunların 800'den
+fazlası daha önce bilimsel literatürde
+belgelenmemiş nesneler. Şu halka gibi
+görünen tuhaf cismi görüyor musunuz?
+Bakın burada da dağılmış, bozulmuş,
+kuyruklu yapılar var. Bunlar alıştığımız
+galaksi görüntülerine pek benzemiyor.
+Araştırmacılar bunları inceledi ve
+birçoğunu kütle çekim merceği bileşen
+galaksi gibi sınıflara ayırdı. Ama hepsi
+hala tamamen açıklanmış değil. Bazıları
+daha ayrıntılı gözlem ve analiz
+gerektiriyor. Bence bu örneği önemli
+yapan şey de bu. Yapay zeka burada
+evrenle ilgili bir teori ortaya atmıyor
+belki ama milyonlarca görüntü içinde
+insan gözünün tek ayıklaması çok zor
+olan tuhaflıkları görünür hale
+getiriyor. Matematikte aynı probleme
+başka bir açıdan bakmamızı sağlamıştı.
+Burada milyonlarca görüntü içinde
+bakacağımız yeri gösteriyor. Bakın bazı
+yapay zeka modelleri daha da ileri
+gidiyor. Zaten bakılmış, incelenmiş bir
+görüntünün içinde bile bir tuhaflık
+bulabiliyor. Özellikle kanserin erken
+teşhisi [müzik] ile ilgili çalışmalarda
+bunun örneklerini görmeye başladık.
+Hatta ben bu konuyla ilgili detaylı bir
+video da hazırlamak istiyorum. O yüzden
+bildirimleri açmayı unutmayın. Mesela
+pankreas kanseri maalesef çoğu zaman geç
+fark ediliyor. Ama Amerika'nın önemli
+sağlık araştırma merkezlerinden Meo
+Clinikte geliştirilen Red Mod adlı yapay
+zeka modeli erken teşhis açısından
+dikkat çekici bir sonuç verdi. Model
+rutin karın tomografisi görüntülerini
+analiz etti. [müzik] Üstelik bu
+görüntülerin çoğu ilk bakışta normal
+görünüyordu. Hatta uzmanlar tarafından
+da normal olarak yorumlanmıştı. Ama
+yapay zeka burada insan [müzik] gözünün
+kolayca seçemeyeceği çok ince doku
+desenlerine baktı. Bazı vakalarda
+pankreas kanserine ait erken işaretleri
+klinik tanıdan 3 yıla kadar önce tespit
+edebildi. Yaklaşık 2000 tomografi
+görüntüsü analiz edildi. Model daha
+sonra pankreas kanseri tanısı alacak
+vakaların %73'ünde [müzik]
+erken işaretleri yaklaşık 16 ay önceden
+yakalayabildi. Aynı görüntüleri yapay
+zeka yardımı olmadan inceleyen [müzik]
+uzmanların yakalama oranı ise bunun
+neredeyse yarısı kadardı. Tabii burada
+yapay zeka kesin tanı koymuyor ama
+normal kabul edilmiş bir görüntünün
+içinde tekrar değerlendirilmesi gereken
+çok ince bir işareti görünür hale
+getiriyor. Buraya kadar baktığımız üç
+örnekte ortak bir nokta var. Bilmiyorum
+dikkatinizi çekti mi? Yapay zeka
+matematikte alışılmış çözüm yolunun
+dışına çıktı. Hubble arşivinde yeniden
+incelenmesi gereken tuhaf nesneleri öne
+çıkardı. Tıptaysa normal kabul edilmiş
+bir görüntünün içinde bazı anormallikler
+buldu. Yani bilimsel keşif motorunun ilk
+dişlisine temas etti. Peki diğer
+dişlilere hiç dokunmuyor mu? Aslında
+onlara da dokunmaya başladı. Çünkü bugün
+yapay zeka sistemleri fark etmenin de
+ötesine geçip eldeki verileri analiz
+ediyor, hipotezler üretiyor. Bu
+sistemlerden biri Kozmos. Amerika
+merkezli Edison Scientific şirketi
+tarafından geliştirilen bir yapay zeka
+bilim insanı sistemi. Kendisine bir
+araştırma hedefi verildiğinde makaleleri
+tarıyor, verileri inceliyor, bulgular
+arasında bağlantılar kuruyor ve sonunda
+bazı hipotezler üretmeye çalışıyor. Tek
+bir çalışma döngüsünde yaklaşık 1500
+bilimsel makaleyi okuyup analiz ediyor.
+Kozmos'un teknik raporunda Alzheimer'dan
+malzeme bilimine kadar uzanan bazı
+örnekler de anlatılıyor. Ben şimdi
+burada tek tek onlardan bahsedip
+kafanızı karıştırmak istemiyorum ama
+demek ki [müzik] artık yapay zeka sadece
+verinin içindeki tuhaf noktaları
+işaretlemiyor. O noktalardan yola çıkıp
+farklı araştırma yolları da
+önerebiliyor. Yani bilimsel keşif
+motorunun ikinci dişisine de dokunuyor.
+Hipotez kurmak. Bilim insanının önüne
+yeni bir başlangıç noktası koyabiliyor.
+Ama bazı riskler de var. Onu da söylemek
+lazım. Bazen bu araçlar anlamlı gibi
+görünen ama aslında yanlış bağlantılar
+da kurabilir. Verideki bir deseni gerçek
+bir işaret sanabilir. Bu yüzden yapay
+zekanın önerdiği her hipotez bilimsel
+bir keşif değil. En fazla test edilmeye
+değer bir aday olabilir. Bu arada bazı
+sistemler sadece hipotez üretmekle de
+kalmıyor. Laboratuvar ortamında hangi
+seçeneğin denemeye değer olduğunu
+gösteriyor. Mesela Google Deepm'ın
+geliştirdiği Alpha Folds proteinlerin ve
+başka biyolojik moleküllerin nasıl
+şekillendiğini, birbirleriyle nasıl
+etkileşebileceğini tahmin etmeye
+çalışıyor. Alfa Fold'un neden bu kadar
+önemli görüldüğünü anlamak için protein
+katlanması problemine bakmak gerekiyor.
+[müzik] Bu yaklaşık 50 yıldır
+biyolojinin en büyük problemlerinden
+biriydi. Proteinlerin üç boyutlu olarak
+nasıl şekil aldığı, vücudumuzda ne işe
+yaradıklarını belirliyor. Ama bu
+şekilleri önceden tahmin etmek çok
+zordu. Çünkü proteinler düz bir ip gibi
+durmuyor. Kıvrılıyor, katlanıyor ve çok
+karmaşık üç boyutlu yapılar oluşturuyor.
+İşte Alfa Fold yardımıyla proteinlerin
+bu yapısı artık tahmin edilebiliyor.
+Bugün sistemin veri tabanında 214
+milyondan fazla protein yapısı için
+tahmin bulunuyor. Hatta bu çalışmalar
+nedeniyle Google Deepmight ekibinden
+[müzik] Demis Hısabis ve John Jumper
+2024 Nobel Kimya Ödülüne layık görüldü.
+Tabii ekip burada durmadı. Hemen
+arkasından AlpaFold 3'ü geliştirdiler.
+[müzik] Bu model sadece tek başına duran
+bir proteinin şeklini tahmin etmekle
+kalmıyor. Proteinlerin DNA ile ya da
+küçük moleküllerle nasıl etkileşime
+girebileceğini de tahmin ediyor.
+Böylelikle üretilen bir ilacın bir
+proteine bağlanıp bağlanamayacağı artık
+daha net görülebiliyor. [müzik] Yapay
+zeka malzeme biliminde de sıçramalar
+yaptı. Mesela Microsoft'un geliştirdiği
+Meather Gen adlı model belirli [müzik]
+özelliklere sahip yeni inorganik malzeme
+yapıları üretmeye çalışıyor. Google Deep
+Mind'ın NOM sistemi de milyonlarca yeni
+kristal yapı tahmin ederek bu alanda
+dikkat çekici bir örneğe imza attı.
+[müzik] Ama aynı kritik sınır burada da
+geçerli. Yapay zekanın önerdiği bir
+molekül ya da malzeme adayının kesin işe
+yarayacağını söyleyemeyiz. O adayın önce
+laboratuvarda üretilmesi gerekir.
+Ardından gerçek dünyada çalışıp
+çalışmadığını görmemiz lazım. Bunun için
+de bazı testlerden geçmesi gerekiyor.
+Yani tabloya genel olarak baktığımızda
+şunu görüyoruz. Yapay zeka artık sadece
+verileri taramıyor. Fark ediyor,
+gözlemliyor, hipotez öneriyor. Bilim
+insanının önüne çok güçlü seçenekler
+koyuyor. Bazı dişlilere temas ediyor ama
+motorun tamamını tek başına
+döndüremiyor. Çünkü bir şeyi fark etmek,
+ondan bir hipotez üretmek yetmez. Onu
+anlamlandırmak gerekir. Yapay zeka daha
+önce görmediğimiz karmaşık bir
+matematiksel yapı ortaya koyabilir ama o
+yapının neden önemli olduğunu, hangi
+eski fikri değiştirdiğini anlamak başka
+bir aşama. Bazı modeller bir yappozun
+parçalarını hızla bir araya getirebilir
+ama o yappozun ortaya çıkardığı resmi
+yorumlamak, insanlığın ortak hafızasına
+yerleştirmek o kadar kolay değil. İşte
+bu yüzden bu sistemler ne kadar
+güçlenirse güçlensin bu motora hala
+ihtiyacımız var. Bilimsel yöntem devre
+dışı kalmıyor. Sadece şekil
+değiştiriyor. Artık karşımızda yalnızca
+insanın ürettiği bir bilim yok. İnsanla
+yapay zekanın birlikte çalıştığı yeni
+bir döneme giriyoruz. Ben bunu biraz
+[müzik] teleskobun icadına benzetiyorum.
+Teleskoplar insan gözünün sınırlarını
+genişletti. Yapay zeka zihnimizin
+sınırlarını genişletiyor. Sadece neye
+baktığımızı değil, neyin bakılmaya değer
+olduğunu da gösteriyor. Eskiden bu keşif
+motoru sadece insanın elindeydi. [müzik]
+Şimdi onu yapay zekayla birlikte
+çalıştırıyoruz. Ve bu yeni dönemde bize
+düşen sadece daha fazla cevap bulmak
+değil, doğru soruları sorabilmek.
+>> [müzik]

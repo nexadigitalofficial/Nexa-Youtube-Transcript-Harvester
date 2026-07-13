@@ -1,0 +1,209 @@
+Başlık
+Blok Zinciri Yaşamın Kökenine Işık Tutabilir mi?
+
+URL
+https://www.youtube.com/watch?v=vUMtMNKaitM
+
+Video ID
+vUMtMNKaitM
+
+Yayın Tarihi
+bilinmiyor
+
+Transkript
+Bu bir zincir blok zinciri değil ona
+birazdan geleceğim bu bildiğiniz klasik
+düz bir zincir her halkası bir diğerine
+bağlı zaten bunu zincir yapan da bu bu
+halkalar birbirini tamamlıyor yani
+bütünü oluşturan güçlü bir bağ kuruyor
+Peki bir an için her bir halkanın Bilgi
+yüklü olduğunu düşünelim hem de bunlar
+öyle sıradan bilgiler değil canlılığa
+dair bilgiler olsun Peki biz bu
+bilgileri doğru
+yaşamın kaynağına ulaşabilir
+miydik bilimsel farkındalığımızı
+artırmak adına her hafta bir konuyu ele
+alıyorum bu videoyu beğenerek katkı
+sağlayabilir daha fazla bilim
+hikayesinden haberdar olmak için abone
+olup bildirimleri açabilirsiniz son
+yıllarda Kripto varlıklarla birlikte
+hayatımıza giren bir kavram var blok
+zinciri en basit tanımıyla verilerin
+dijital ortamda şifrelenerek
+kaydedildiği bir tür kayıt defteri ya da
+listesi bir blok zinciri bilgileri
+gruplar halinde bir araya topluyor
+bunlara bilgi kümelerini tutan bloklar
+diyebiliriz bu blokların belirli bir
+depolama kapasitesi var dolduk lında
+kapanıp önceden dolmuş olan bloğa
+bağlanarak blok zinciri haline geliyor
+Bu sayede bir veri zinciri oluşuyor blok
+zincirindeki her halka bir öncekiyle
+doğrulanmış ve şifrelenmiş bilgileri
+içeriyor Böylelikle tüm veri zincirinin
+Güvenliği ve bütünlüğü sağlanmış oluyor
+blok zinciri teknolojisi Kripto
+varlıklar altyapısını oluşturan bir
+teknoloji olarak biliniyor zaten son
+yıllarda adını hepimiz çok sıkça
+duyuyoruz Ancak bugün Geldiğimiz noktada
+birçok farklı sektör ve alanda da aktif
+olarak kullanılıyor Örneğin sağlık
+alanında hastaların sağlık kayıtlarının
+güvenli ve değiştirilemez bir şekilde
+saklanmasına olanak tanıyor tedarik
+zinciri yönetiminde ürünlerin nereden
+geldiğini ve hangi süreçlerden geçtiğini
+anlamak için kullanılıyor blok zinciri
+Akademi dünyasında da araştırma
+verilerinin kaydı paylaşımı ve doğr
+asında kullanılan önemli bir araç haline
+geldi şimdi buraya kadar olanları zaten
+birçoğumuz biliyoruz ama beni asıl
+heyecanlandıran şey bir grup kimyagerin
+yaptığı çalışma oldu Polonyalı
+araştırmacı bsos gzb ve Ekibi yaşamın
+nasıl başladığını bulabilmek için
+şimdiye kadarki en büyük kimyasal
+reaksiyon ağını oluşturmayı başardı
+yaşamın kökenlerinden bahsediyoruz bunu
+araştırmak için milyarlarca yıllık bir
+veri seti gerekiyor Yani ne kadar büyük
+bir bilgi işlem gücü gerektiğini hayal
+edin ya da etmeyin Ben size direkt
+söyleyeyim tahminlere göre yaşamın
+kaynağını araştırmak için moleküller
+arasındaki 11 milyardan fazla olası
+tepkimeye bakmak gerekiyor 11 milyar
+tepkime üzerinde çalışılması gereken çok
+fazla olasılık var işte devasa bir bilgi
+işlem gücüne ihtiyaç duymamızın sebebi
+tam olarak bu gris bossk ve Ekibi işte
+önce bunu fark etti ama böylesine büyük
+bir araştırmayı yürütecek bir süper
+bilgisayarları yoktu çünkü böylesine
+Büyük ölçekli hesaplamalar yapabilen
+bilgisayarlar hem çok pahalı hem de
+dünyada sınırlı sayıda araştırma ekibi
+onun yerine bir Kripto para madenciliği
+Platformu olan golem'i kullandı golem
+dünya genelinde dağıtılmış bir
+bilgisayar ağına sahip bir platform
+farklı kullanıcılara ait bilgisayarların
+işlem güçlerini birleştirerek Büyük
+ölçekli hesaplama işlemleri yapılmasını
+sağlıyor bu platform üzerinde
+kullanıcılar Kendi bilgisayarlarının
+boşta kalan işlem gücünü kiraya
+verebiliyorlar gzb ve ekibi de bu
+platform yardımıyla dünya genelindeki
+yaklaşık 20.000 bilgisayarın işlem
+gücünden yararlandı ekip ilk olarak su
+metan ve amonyak içeren bir erken yaşam
+ağı oluşturdu Peki neden bu üç moleküle
+odaklandı Çünkü bu moleküllerin 4 milyar
+yıl önce dünyanın erken dönemlerinde
+mevcut olduğu düşünülüyor araştırmacılar
+bu moleküller arasında gerçekleşebilecek
+11 milyar farklı kimyasal tepkimeden en
+olası ve işlevsel olan 4.9 milyarını
+belirlediler ama olasılıklar hala çok
+fazla 4.9 milyar kimyasal tepkimeden söz
+ediyoruz Bu öyle hiç de azımsanacak bir
+rakam değil ekip üyeleri Bu aşamadan
+sonra elde ettikleri bilgileri
+bilgisayarların işleyebileceği formata
+dönüştürdü Tamam bu bilgiler
+bilgisayarların anlayabileceği dile
+çevrildi Ama tüm bu olasılıklar nasıl
+simüle edilecek asıl zor olan kısım bu
+yani hangi Molekülün hangi aşamada
+birleşip ayrılabileceğini doğru olarak
+belirleyip sonra onların simülasyonunu
+oluşturmak gerekiyor işte ekip üyeleri
+bu noktada blok zinciri isini kullandı
+bu Teknoloji sayesinde milyarlarca
+tepkimenin nasıl gerçekleşeceğini doğru
+bir şekilde
+modelle bu çalışmayla yaşamın kökenleri
+Yani nasıl oluştuğuna dair bir cevap
+arandı Şu an için henüz net bir cevap
+yok Ancak yine de bu çalışmalar bilim
+Dünyası için Devrim niteliğinde Çünkü bu
+incelenen tepkimeler bugüne kadar
+varsayılan Önemli bir bilgiyi kökten
+değiştirdi Bu araştırma milyarlarca
+molekülden yalnızca birkaç yüzünün kendi
+kendine çoğ alabilme yeteneği olduğunu
+gösterdi Bakın bu bilgi Çok önemli çünkü
+bilim insanları yaşamın başlangıcında
+moleküler yapıların kendiliğinden
+çoğaldığını düşünüyorlar Ancak bu
+çalışma bize küçük moleküllerin çok
+nadir bir şekilde kendi kendine
+çoğalabilen gösteriyor 4.9 milyar
+molekülden sadece birkaç yüzü bu sonuç
+yaşamın kökenleri ve moleküler evrimle
+ilgili bilgileri alt üst edebilir Çünkü
+bu bulgular yaşamın başlangıcında Belki
+de farklı moleküllerin devreye girdiğini
+gösteriyor Örneğin bazı el moleküller
+çoğalma yeteneğini kazanmadan önce bir
+takım kimyasal döngüler içinde var
+olmayı başarmış olabilirler Yani belki
+de kendi kendine çoğalan ilkel
+moleküllerden önce karmaşık moleküller
+ortaya çıktı Eğer öyleyse bu durum
+yaşamın nasıl başladığına dair
+bildiğimiz tüm şeyleri değiştirebilir
+yani hayatın temelleri Bizim
+varsaydığımız daha basit moleküler
+etkileşimlerle atılmış Olabilir Peki
+ilkel moleküller kendi kendine
+çoğalmadan nasıl çoğaldı ve nasıl yaşama
+oluştu
+gbsk bu bulgulara ilişkin şöyle diyor
+yaptığımız çalışmada ilkel moleküllerin
+ortaya çıkışını gördük ancak kendi
+kendine çoğaldık göremiyoruz Bu yüzden
+belki de kendini kopyalama evrimde daha
+sonra ortaya çıktı peki kendini
+kopyalama neden bu kadar önemli Bunu da
+başka bir zincirle açıklayabiliriz DNA
+zinciri DNA bilinen en etkili kendini
+kopyalama mekanizmasını içeren bir
+biyolojik zincir her bir DNA molekülü
+kendini neredeyse mükemmel bir
+doğrulukla kopyalayabilir ve bu süreç
+tüm canlı yaşamın devamlılığını sağlıyor
+DNA zinciri ve blok zinciri bu iki
+zincir arasındaki benzerlik dikkatinizi
+çekti mi Her ikisi de bilgiyi güvenli
+bir şekilde saklama ve aktarma
+mekanizmalarına sahip İşte bu bize
+teknolojinin ve biyolojinin nasıl
+birbirinden ilham alabileceğini
+gösteriyor dikkat ettiyseniz konu hep
+Zincire çıkıyor Çünkü zincirler yaşam
+için gerçekten çok önemli ben de o
+yüzden videonun başında size temsili
+olarak böyle bir zincir gösterdim işte
+gris bossk ve ekibinin yürüttüğü o
+araştırma Zincire yeni ve değerli bir
+Halka daha ekledi tıpkı bir zincirin
+halkalarının birbiri ardına sıralanması
+gibi bilimsel keşiflerde birbirini
+izleyen ve destekleyen adımlardan
+oluşuyor her yeni bulgu Bir önceki
+bilgiyle bağlantılı ve gelecek
+çalışmalar için sağlam bir temel
+oluşturuyor bilim bu Zincire Her yeni
+halkayı eklediğinde
+Biz de yaşamın ve hatta evrenin
+kaynağına ulaşmak için beyinlerimiz Deek
+Zincire bir Halka daha ekliyoruz
+[Müzik]

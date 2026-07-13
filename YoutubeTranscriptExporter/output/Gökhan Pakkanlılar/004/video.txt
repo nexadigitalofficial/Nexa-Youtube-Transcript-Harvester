@@ -1,0 +1,283 @@
+Başlık
+Artificial Neuron Sent a Signal, Brain Cells Responded
+
+URL
+https://www.youtube.com/watch?v=WQ47sUX4lxY
+
+Video ID
+WQ47sUX4lxY
+
+Yayın Tarihi
+bilinmiyor
+
+Transkript
+Size evrendeki en karmaşık bilgisayarı
+göstereyim. İnsan beyni. Bu organ bugün
+yapay zekayı çalıştıran şu makineleri
+tasarladı. Sonra onları büyüttü.
+Birbirine bağlayıp dev veri merkezlerine
+çevirdi. Bu merkezler megwat ölçeğinde
+devasa elektrik gücü kullanıyor. Ama
+onları tasarlayan beyin yaklaşık 20
+watt'lık güçle çalışıyor. Şu ampul
+kadar.
+Hatta bu bile fazla. Şöyle ışığı
+azaltayım. neredeyse loş bir ampule
+karşılık geliyor. İyi de bu işte bir
+terslik yok mu? Biz makineleri
+büyüttükçe devasa enerjiler harcıyoruz.
+Beyinse 86 milyar nöronu şu kadarlık
+güçle çalıştırabiliyor.
+Peki beynimiz bunu nasıl yapıyor
+olabilir? Beyinde elektrik sadece güç
+kaynağı anlamına gelmez. Bu atımların
+zamanlaması çok önemli. O sinyaller ne
+zaman geliyor, ne kadar sürüyor, hangi
+ritimde tekrar ediyor? Bunlar beynin
+dili gibi. Nöronlar kendi aralarında
+böyle haberleşiyorlar. Peki bir makine
+bir nöronla haberleşebilir mi? Yani
+yapay bir nöron üretsek ona gerçek bir
+nöronun anlayabileceği dili öğretebilir
+miyiz? Bilim insanları işte bunu
+başardı. O çalışmadan bahsedeceğim ama
+önce çok küçük bir şeye odaklanmamız
+gerekiyor. Tek bir nörona. Bir nöronu
+basit bir kablo gibi düşünmeyin. Çünkü
+kabloya gelen elektrik bir uçtan girer
+diğer uçtan çıkar. Ama nöronlarda durum
+çok daha karmaşık. Bir nöron önce
+çevresinden gelen sinyalleri Bu
+sinyaller üst üste bindiğinde hücre
+içinde bir gerilim oluşur. Belirli bir
+eşiği aşınca nöron aniden ateşlenir ve
+kısa ama güçlü bir elektriksel atım
+üretir. Buna bilimde spike deniyor.
+Fakat burada sadece 1000 nörona sinyal
+gelmesinden bahsetmiyoruz. O sinyalin
+zamanlaması ve ritmi de önemli. Tıpkı
+bir piyanoda olduğu gibi
+rastgele tuşlara basarsanız ses çıkar
+ama müzik çıkmaz. Öyle değil mi? O
+tuşlara belli [müzik] aralıklarla belli
+bir ritimle basmanız gerekir.
+Nöronlar için de benzer bir durum
+geçerli. Atımların belli bir ritmi var.
+İşte Amerika'daki Nordester ekibinin
+geliştirdiği yapay nöron tam da bu ritmi
+taklit edebiliyor. Ama önce bir şeyi
+netleştirelim. Bu yapay nöron dediğimiz
+şey gerçek bir hücre değil. DNA'sı yok.
+Metabolizması da yok. Yani bilim
+insanları küçük bir beyin hücresi falan
+üretmedi. Nöron benzeri elektriksel
+atımlar üreten bir cihaz tasarladılar.
+Ama bu cihaz klasik dijital devrelerden
+farklı çalışıyor. Günümüzdeki
+bilgisayarlardaki çipler çok güçlü ama
+canlı doku gibi esnek ve ritmik değil.
+Bu fark önemli çünkü sinir sistemi ile
+birlikte çalışacak bir cihazın sadece
+elektriksel olarak güçlü olması
+yetmiyor. Fiziksel uyum da gerekiyor.
+Çünkü canlı doku sert bir metal parçası
+gibi davranmaz. Yumuşaktır. Hareket
+eder, şekil değiştirir. Çevresindeki
+[müzik]
+dokularla sürekli temas halindedir. Bu
+yüzden elektronik bir cihazın sinir
+sistemiyle uyumlu çalışması için sadece
+sinyal göndermesi [müzik]
+yetmez. O sinyali taşıyan yapı bedene
+uyum sağlayabilmeli. [müzik] Yani mümkün
+olduğunca esnek, hafif ve biyolojik
+dokuya uyumlu olması gerekir. Araştırma
+ekibinin geliştirdiği cihazlar da bu
+yüzden klasik silikon çiplerden
+ayrılıyor. Bu cihazlar özel elektronik
+mürekkeplerle esnek bir yüzeyin üzerine
+baskı yapar gibi üretildiler. İçlerinde
+grafen gibi iletken malzemeler ve çok
+ince yarı iletken yapılar var. Asıl
+mesele elektriğin bu yapının içinde
+nasıl davrandığı. Elektrik burada düz
+bir kablodan akar gibi ilerlemiyor. Bazı
+koşullarda çok dar, düzensiz bir yoldan
+geçmek zorunda kalıyor. Bu dar yol
+elektriğin birikip bir eşiği aşmasına
+sebep oluyor. O eşik aşıldığında da ani
+bir elektriksel atım oluşuyor. Tıpkı
+nöronlardaki gibi. Sonra sistem tekrar
+başa dönüyor. Yani kendi ritmini üreten
+küçük bir elektronik nöron gibi
+çalışıyorlar. Araştırmacılar bunu
+yaparken normalde kusur sayılabilecek
+bir şeyi avantaja çevirdi. Çünkü bu tür
+baskı elektroniklerde mürekkebin içinde
+yapıyı bir arada tutan bazı kalıntılar
+bulunur. Normalde birçok mühendis bu
+kalıntıları temizlemek ister çünkü
+elektrik akışını bozabilir. Ama burada
+ekip o kusuru tamamen yok etmek yerine
+kontrollü biçimde kullandı. Elektrik o
+düzensiz dar yollardan geçmek zorunda
+kaldı ve tam da bu dar geçitler cihazın
+nöron benzeri atımlar üretmesini
+sağladı. Buraya kadar güzel. Elektronik
+yapı nöron benzeri atımlar üretebildi.
+Peki canlı nöronlar buna gerçekten bir
+yanıt verebildi mi? İşte araştırmanın en
+kritik detayı da burası. Araştırmacılar
+bu yapay nöronlardan gelen elektriksel
+sinyalleri fare beyninden aldıkları
+canlı doku kesitleri üzerinde test etti.
+Bu ayrım önemli çünkü burada sadece
+bilgisayar ekranında test edilen bir
+modelden bahsetmiyoruz. Gerçek canlı bir
+sinir dokusu var ama aynı zamanda bir
+insanın beynine takılmış hazır bir cihaz
+da değil. Yani çalışma teori ile
+uygulama arasında bir yerde duruyor.
+Laboratuvarda gerçek biyolojik yanıt var
+ama henüz klinik uygulama yok. Araştırma
+ekibi çalışmada özellikle beyincik
+bölgesindeki nöronlara baktı ve şunu
+gördüler. Yapay nöronun ürettiği
+elektriksel atımlar gerçek nöronlarda
+elektriksel bir tepki oluşturdu. Yani
+canlı hücre bu sinyali anlamsız bir
+elektrik gürültüsü gibi karşılamadı. Bir
+yanıt verdi. Sinyal yapaydı ama yanıt
+canlıydı. Tabii yanıt derken bilinçli
+bir cevaptan söz etmiyoruz. Ortada bir
+düşünce alışverişi yok. Makine ile beyin
+arasında bizim anladığımız anlamda bir
+diyalog da yok. Ama makine beyin
+hücresinin kapısını doğru bir ritimde
+çalmayı başardı. Bu fark küçük gibi
+görünüyor ama çok önemli. Çünkü burada
+bir nörona sadece elektrik vermiyoruz.
+Onun anlayabileceği bir ritimde
+elektriksel bir cümle kurmaya
+çalışıyoruz. Bir anlamda makine canlı
+hücreye onun dilinde sinyal gönderiyor.
+İşte bu yüzden bu çalışma sadece ilginç
+bir laboratuvar deneyi değil. Beyin
+makine arayüzlerinde çok kritik bir kapı
+aralandı. Çünkü arayüz dediğimiz şey
+aslında iki dünya arasındaki temas
+noktası. Bir tarafta elektronik var.
+Kablolar, voltajlar, devreler. Diğer
+taraftaya canlı sinir dokusu. Değişken,
+hassas ve ritme duyarlı bir yapı.
+[müzik] İkisi arasında bir tercüman
+gerekiyor anlaşabilmeleri için. Ama
+bugünkü birçok sistemde [müzik] o
+tercüman biraz kaba çalışıyor. Makine
+diyor ki, "Ben sana elektrik vereyim,
+sen bir şekilde tepki ver." Ama bu yeni
+yaklaşımla [müzik] birlikte cihaz şunu
+söylüyor. "Sana doğal elektriksel
+ritmine uygun bir sinyal göndereceğim.
+[müzik] Sen de ona göre bana bir yanıt
+ver. Bu ikisi arasındaki fark çok büyük
+ve o kaba tercüman bu çalışmayla [müzik]
+birlikte ilk kez daha nazik davranmaya
+başladı. Mesela bugün düşünceyle kontrol
+edilebilen protezler var [müzik] ya da
+kaslara yeniden hareket sinyali
+göndermeye çalışan bazı sistemlerde
+bulunuyor. Bunlar felçli hastalarda
+kullanılıyor ama hepsinde ortak bir
+sorun var. Cihaza elektrik verebiliyoruz
+ama o elektriği [müzik] sinir sisteminin
+anlayabileceği bir dile çeviremiyoruz.
+Bunu Stephen Hawking örneğinden
+hatırlayabiliriz.
+Onun zihni oradaydı ama bedeni o zihnin
+dünyayla kurduğu bağlantıyı neredeyse
+tamamen kaybetmişti. Teknoloji geriye
+kalan o incecik bağlantıyı aldı ve sese
+çevirdi. Ama burada önemli bir ayrım
+var. Hawking'in kullandığı sistem
+beynini okumuyordu. Sinir [müzik]
+sistemiyle doğrudan elektriksel bir
+diyalog da kurmuyordu. Bedende kalan çok
+küçük bir hareketi yakalayıp onu
+kelimelere dönüştürüyordu. Peki bir gün
+teknoloji [müzik]
+o fiziksel işareti beklemek zorunda
+kalmadan sinir sisteminin kendi sinyal
+diline doğrudan yaklaşabilir mi? Bilim
+insanlarının ürettiği yapay nöronla bu
+soruya yönelik çok somut bir adım
+atıldı. Canlı bir nöron makineden
+[müzik] gelen sinyali yabancı bir
+gürültü olarak değil anlaşılır bir
+sinyal olarak algıladı. Bu işin bedenle
+ilgili tarafı ama aynı fikir
+bilgisayarların geleceği için de önemli.
+Bugünkü bilgisayarların içinde
+milyarlarca transistör var. Bunları çok
+küçük aç kapı anahtarları gibi
+düşünebilirsiniz. Açılırlar, kapanırlar.
+0 ve 1'lerle işlem yaparlar. [müzik] Biz
+yıllarca bu anahtarları küçülterek aynı
+alana daha fazla işlem gücü sığdırmaya
+[müzik] çalıştık. Ama bunun da fiziksel
+sınırları var. Daha fazla transistör
+daha fazla ısı demek. Daha fazla ısı
+daha fazla enerji ve soğutma ihtiyacı
+demek. Üstelik bu sistem çok güçlü olsa
+da oldukça katı bir mimarisi var.
+Parçaların yeri, devrelerin görevi
+belli. Fabrikadan çıktıktan sonra kendi
+yapısını sürekli yeniden kuran bir
+sistem değil. Beyinse bambaşka bir yapı.
+Yumuşak, üç boyutlu, bağlantılarını
+sürekli değiştiren canlı bir ağ gibi.
+Yeni bir şey öğrendiğimizde sadece bilgi
+eklenmiyor ki. Beynin bağlantıları da
+değişiyor. Beyin çok az güç harcayarak
+bilgiyi bambaşka bir mimari ile organize
+ediyor. [müzik] Araştırmacıların amacı
+da aslında beyni birebir kopyalamak
+değil. Beynin bazı prensiplerini
+elektronik dünyaya taşıyan yeni
+sistemler geliştirmek. Bir sistem sadece
+açılıp kapanmak yerine farklı ritimlerde
+farklı atım desenleriyle çalışabilirse
+aynı bilgiyi daha zengin biçimde
+işleyebilir. Bu da daha az enerjiyle
+daha verimli çalışan bilgisayarlar
+demek. Bu alandaki çalışmalara
+nöromorfik elektronik deniyor. [müzik]
+Yani beyin benzeri elektronik
+diyebiliriz. Ama özellikle tekrarlamak
+istiyorum. Bütün bunların bir düşünce
+okumayla ilgisi yok. Bilinç aktarımından
+da bahsetmiyoruz. Ama canlı bir nöronun
+elektronik sistemden gelen bir sinyale
+yanıt verebilmesi bile yeterince heyecan
+verici bir gelişme. Aslında bütün hikaye
+dönüp dolaşıp yine şu ampüle geliyor.
+Çünkü insan beyninin kullandığı güç
+aşağı yukarı bu kadar. Ama o küçük
+enerjiyle çalışan yapı görüyor, duyuyor,
+öğreniyor [müzik] ve bize şunu
+hatırlatıyor. Canlılık her zaman daha
+büyük sistemlerle [müzik] çalışmaz.
+Bazen daha doğru temas gerekir.
+[homurdanır] Daha hassas zamanlama, daha
+uyumlu bir. Bu çalışma da işte tam bu
+yüzden önemli. Bir elektronik yapı canlı
+bir nöronun tamamen yabancı görmediği
+bir sinyal üretebildi.
+[boğazını temizler] Geleceğin büyük
+teknolojileri belki de beynin yerine
+geçmeyecek [müzik] ama onunla aynı dili
+konuşmayı öğrenecek. Çünkü canlılık
+sadece komut [müzik] bekleyen bir makine
+değil. Dinlenmesi gereken bir ritim ve
+belki de teknoloji ilk kez o ritmi
+duymaya başladı. [müzik]

@@ -1,0 +1,274 @@
+Başlık
+Bu Yapay Zeka Ne Düşündüğünüzü Biliyor!
+
+URL
+https://www.youtube.com/watch?v=8nJMVQ5rQ_o
+
+Video ID
+8nJMVQ5rQ_o
+
+Yayın Tarihi
+bilinmiyor
+
+Transkript
+[Müzik]
+[Alkış]
+birazdan Aklımdan geçenleri yazıya
+[Müzik]
+dökeceğim Peki ben yazmaya başladığımda
+beyin sinyalleri analiz eden bir makine
+olsaydı ne
+olurdu mesela düşündüğüm kelimeleri
+tahmin edebilir
+miydi yani zihnimi okuyabilir miydi
+tam olarak öyle olmasa da artık buna çok
+yakınız Çünkü Yapay Zeka beynimizin
+içindeki şifreleri kırmaya başladı bile
+Meta şirketi Aklımızdan geçenleri tahmin
+edebilen bir Yapay Zeka modelini test
+etti Brain to quarty yani beyinden
+klavyeye model beyin sinyallerini yazıya
+dökmeyi amaçlıyor ve bunu % doğruluk
+oranıyla başarıyor Peki bu Yapay Zeka
+gerçekten düşüncelerimizi okuyabiliyor
+mu yoksa Aklımızdan geçen düşünceye en
+yakın sonucu mu tahmin ediyor Bunu
+birazdan anlatacağım ama önce beynimizin
+nasıl çalıştığını anlayalım insan beyni
+milyarlarca nörondan oluşuyor ve her
+hareketimiz her düşüncemiz elektriksel
+Bir akım yaratıyor Örneğin bir kelimeyi
+söylemek istediğimizde önce beynimizin
+dil merkezleri yani broka ve vernik
+bölgeleri devreye giriyor bu bölgeler
+hangi kelimeyi seçeceğimiz belirliyor
+ardından motor kortex ses tellerimizi
+dudaklarımızı ve dilimizi kontrol ediyor
+Yani beyin tıpkı bir orkestra şefi gibi
+farklı bölgeleri yöneterek
+düşüncelerimizi kelimelere çeviriyor
+Peki Yazı yazarken ne oluyor yazı yazmak
+konuşmaktan biraz daha karmaşık bir
+süreç Çünkü sadece kelimeleri düşünmek
+değil aynı zamanda ellerimizi ve
+Parmaklarımızı da kontrol etmek
+zorundayız motor kortex yani beynimizin
+hareketleri yöneten bölümü Yazı
+yazdığımız sırada ellerimize sinyaller
+gönderiyor ve parmaklarımız klavyedeki
+doğru tuşlara basıyor beyindeki Tüm bu
+aktiviteler EEG veya Meg gibi cihazlarla
+ölçülebiliyor bu ölçümlerle Biz
+beynimizin hangi bölgesinin ne zaman
+aktif olduğunu görebiliyoruz Yazı
+yazarken hangi beyin dalgalarının
+devreye girdiğini tespit etmek mümkün
+ancak beyin sinyalleri oldukça karmaşık
+elektriksel aktiviteler gürültülü ve çok
+değişken Aynı kelimeyi iki farklı kişi
+düşündüğünde beyinlerinde oluşan
+sinyaller birebir aynı olmay
+Hatta aynı kişinin bile beyin sinyalleri
+tutarlı değil duygu durumu konsantrasyon
+seviyesi yorgunluk gibi faktörler beyin
+dalgalarını etkiliyor Yani bir kelimeyi
+yorgunken söylediğimizde oluşan beyin
+dalga sinyaliyle enerjik söylediğimizde
+oluşan sinyal aynı değil Peki böylesine
+karmaşık bir sistemi metanın test ettiği
+Yapay Zeka nasıl çözebildiği
+değil yapılan deneylerde beyin sinyal
+belirli bir Bağlam içinde analiz edildi
+ve model bu sinyalleri kullanarak
+kelimeleri tahmin etmeye çalıştı
+İspanya'daki bir laboratuvarda 35
+gönüllü önceden belirlenmiş metinleri
+saatler boyunca yazdılar bunu yaparken
+klavye kullandılar o sırada gönüllülerin
+beyin aktiviteleri me yani
+magnetoensefalografi cihazı tarafından
+kaydedildi ölçümlerin olabildiğince
+hassas olması gerekiyor Çünkü beyin
+sinyaller son derece zayıf Dolayısıyla
+gürültülü bir ortamda anında kaybol
+zaten bu yüzden bu test oldukça sessiz
+bir laboratuvar ortamında yapıldı
+gönüllülerin beyin sinyalleriyle yazılan
+kelimeler arasında tutarlı bir eşleşme
+sağlanması amaçlandı yani sisteme
+belirli kelimelere ve harflere karşılık
+gelen sinyalleri Öğrettiler test
+sırasında model bireysel beyin
+aktivitelerine adapte oldu gelelim veri
+işleme sürecine bunun için 3 aşamalı bir
+yapı kullanıldı önce beynin yaydığı
+sinyalleri filtre gibi Süzen bir sistemi
+devreye soktular convolution n Yani
+konvolüsyonel sinir ağı Bu ağ beyin
+sinyallerinde desenleri tespit ediyor
+Yani hangi beyin dalgası aktivitesinin
+hangi harfe karşılık geldiğini buluyor
+Bu Tıpkı eski bir radyo frekansını
+ayarlamak gibi Yani önce sinyalleri
+düzenliyor Transformer model adı verilen
+modelde konvolüsyonel sinirağı
+tarafından çıkarılan sinyalleri daha
+büyük bir dil bağlamında işliyor Örneğin
+biri elma kelimesini yazmaya
+başladığında model önce E harfini
+tanımlıyor Ard beyin sinyallerini takip
+ederek lma kelimesini tahmin ediyor Yani
+oluşan sinyalleri Bağlam içinde
+yorumluyor sürecin son aşamasında
+önceden eğitilmiş dil modeli kullanıldı
+bunu chat gpt gibi düşünebilirsiniz Bu
+modelde tahmin edilen kelimeleri gramer
+bağlam ve dil bilgisi açısından
+değerlendiriyor mesela elma yerine Emla
+yazılmışsa model bunu düzeltiyor Yani
+tıpkı telefonlardaki otomatik düzeltme
+sistemi gibi çalışıyor işte tüm bu süreç
+beyin sinyallerin anlamlı bir yazı
+üretilmesini sağlıyor bu testlerde
+sadece Mac değil EEG yani elektro
+ensefalografi de kullanıldı ancak EEG
+ile yapılan Tahminlerin doğruluk oranı
+yaklaşık % 33 Ken macile yapılan
+tahminler % 180'e kadar çıktı düşünceyi
+yazıya çevirme çalışmaları yeni değil
+2023 yılında Sydney Teknoloji
+Üniversitesi çalışanları beynin
+elektriksel aktivitesini kafa derisi
+üzerinden kaydeden bir sistem üzerinde
+çalıştılar katılımcılara elektriksel
+beyin aktivitesini kaydeden bir başlık
+takıldı elde edilen EEG kayıtları daha
+sonra the Wave adı verilen bir Yapay
+Zeka modeli kullanılarak metne
+dönüştürüldü Peki metaın Yapay Zeka
+modelinde nasıl bir fark var doğruluk
+oranı çok daha artırıldı 2023'te deneyde
+% 40 Ken şimdiki model % 180 oranında
+doğru sonuç veriyor O zamanki sistemde
+sadece zayıf sinyal çözünürlüğüne sahip
+EEG kullanılıyordu Şimdi ise ma
+sayesinde Bu sinyaller çok daha iyi
+işlenebiliyor
+önceki modelde klasik makine öğrenmesi
+yöntemleri veya Basit yapay sinir ağları
+kullanılıyordu Şimdi ise üç aşamalı
+Yapay Zeka modeli var artık sadece
+kelime ve harfleri tek tek tanımaya
+çalışmıyor cümleleri Bağlam içinde
+tahmin edebiliyor ama üstüne basa basa
+tekrarlamak istiyorum Bu bir zihin okuma
+değil arkadaşlar henüz O noktaya
+gelmedik burada Yapay Zeka düşüncelerin
+dile nasıl döküldüğünü anlamaya
+Çalışıyor yani beyindeki sinyallerin
+kelimelerle nasıl eşleştiğini öğrenerek
+ilerliyor Mesela sabah kalktığınız ve
+kahvee ihtiyacınız var bilinçaltı
+harekete geçti sonra bu istek netleşti
+ama hala kelimelere dökülmedi beynin dil
+bölgesi devreye girdi ve kahve içmeliyim
+düşüncesi oluştu ardından motor komutlar
+gönderildi ve kahve içmeliyim şeklinde
+kelimelere döküldü işte beyin sinyalleri
+bu süreçte kahve içmek olmalı gibi
+kelimelerle ilişkili belirli bir
+aktivite deseni oluşturuyor yani Beyin
+dalgalarının içinde kahve içmeliyim diye
+yazan bir sinyal yok Brain to quarty ne
+yapıyor beynin oluşturduğu karmaşık
+sinyalleri analiz ederek en olası
+kelimeyi tahmin etmeye çalışıyor dediğim
+gibi henüz zihin okuma yok içsel
+monologlar ya da hayal edilen şeyler
+sistemde Şu an için işlenemiyor Brain to
+query Şimdilik gerçek zamanlı bir
+akıcılık da çalışmıyor cümle
+tamamlandıktan sonra işleniyor Ayrıca
+beyin sinyalleri kişiden kişiye Çok
+değişken olduğu için herkes üzerinde
+aynı başarıyı yakalamakta zor yine de %
+oldukça yüksek bir oran kullanılan Mac
+cihazı 500 kg ve 2 milyon dolar
+değerinde hadi parayı bir yerden
+buldunuz ama taşınabilir bir cihaz
+olmadığı için günlük hayatta
+kullanılması söz konusu değil Yani henüz
+belli sınırlar var Ancak teknoloji o
+kadar hızlı ilerliyor ki bir yıl
+sonrasını kestirmek neredeyse imkansız
+mesela Mac cihazı şu an devasa boyutta
+Ama gelecekte daha taşınabilir ve uygun
+fiyatlı hale gelebilir Böylece beyin
+dalgalarından yazı yazmak pratik bir
+çözüme dönüşebilir kafaya takılan hafif
+ve kablosuz bir Mac cihazı hayal edin
+Şimdi benim aklıma birçok soru geliyor
+mesela Gelecekte bu teknoloji nörolink
+gibi beyin implantları ile birleşebilir
+mi beyin sinyalleriyle bilgisayarlar
+veya telefonlar kontrol edilebilir mi
+Kuşkusuz bu çalışmalar konuşma
+engelliler için büyük bir devrim
+olabilir En güzel yanı da bu ALS felç
+veya konuşma bozukluğu olan bireyler
+için doğrudan beyinle yazı yazma imkanı
+doğabilir hatırlayın ünlü bilim insanı
+Stephen Hawking iletişim kurmak için
+gelişmiş bir teknoloji kullanıyordu
+ancak tabii onun kullandığı sistem
+doğrudan beyin sinyallerini değil hafif
+kas hareketlerini
+algılıyo karanlık tarafını Es geçmemek
+lazım Ben videolarımda özellikle bunu
+vurguluyorum Çünkü malesef bu
+teknolojiler her zaman iyi niyetle
+kullanılmıyor bırakın zihin okumayı şu
+an telefonlarımız ve bilgisayarlarımız
+bile sürekli kullanıcı verilerini
+topluyor yani bilgilerimiz her zaman
+güvende olmayabilir gelecekte beyin dal
+dalgalarını okuyabilen bir sistem
+düşüncelerimize de erişebilir eğer bir
+gün bu teknoloji gelişip gerçek zamanlı
+zihin okuma kapasitesine ulaşırsa başka
+biri bilinçaltımızdaki düşünceleri bile
+görebilir Facebook'un geçmişte veri
+skandallarına karıştığını düşünürsek
+Meta bu teknolojiyi Acaba nasıl
+kullanacak kafanızda epeyce bir soru
+işareti oluştu değil mi ya da hackerlar
+bu teknolojiyi Ele geçirirse Ne olacak
+Kredi kartı bilgilerini çalmaktan daha
+büyük bir tehditten bahsediyorum
+Beynimiz hacklenebilir mi
+ya da örneğin bir gün düşüncelerimiz de
+reklamlarla hedeflenebilir mi bugün
+İnternet ortamında arama geçmişimiz
+tıkladığımız linkler izlediğimiz
+videolar ve yazdığımız mesajlar
+üzerinden hedefli reklamlar gösteriliyor
+beyin sinyallerini okuyan Yapay Zeka
+modelleri yaygın hale gelirse artık
+düşündüklerimiz bile bir pazarlama
+unsuru haline gelebilir şimdi böyle
+Black Mirror tarzı distopik senaryolara
+girip sizi korkutmak istemem ama aklıma
+daha neler geliyor neler mesela Eğer bir
+sistem beynimizin aktivitelerini okuy
+ileride tersine mühendislikle beyne veri
+göndermek de mümkün olabilir mi yani
+beyin sinyaller imiz doğrudan Manipüle
+edilebilir mi ya da düşünce suçları
+ortaya çıkabilir mi bir kişi bir suç
+[Müzik]
+işlemesiyle devam edecek her zamanki
+gibi sınırları Zorlayacak bilinmeyeni
+keşfedecek
+ancak onun nasıl kullanılacağını
+belirleyen yine biz insanlar olacağız
+[Müzik]

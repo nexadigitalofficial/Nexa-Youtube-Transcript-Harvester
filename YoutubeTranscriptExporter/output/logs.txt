@@ -1,0 +1,67 @@
+2026-07-13 08:23:20 | WARNING  | Kanal adı tespit edilemedi (@YigitNarin): [0;31mERROR:[0m [generic] '@YigitNarin' is not a valid URL
+2026-07-13 08:23:21 | INFO     | Toplam 0 video bulundu.
+2026-07-13 08:23:21 | ERROR    | Video bulunamadı: @YigitNarin
+2026-07-13 08:25:32 | INFO     | Toplam 62 video bulundu.
+2026-07-13 08:25:34 | INFO     | [✓] Artemis II Neden Ay'a İnmedi? — auto
+2026-07-13 08:25:34 | INFO     | [✓] Has the Future Already Happened? The Block Universe and Free Will — auto
+2026-07-13 08:25:34 | INFO     | [✓] Artificial Neuron Sent a Signal, Brain Cells Responded — auto
+2026-07-13 08:25:34 | INFO     | [✓] Is Teleportation Becoming a Reality? | Quantum Teleportation Experiment — auto
+2026-07-13 08:25:34 | INFO     | [✓] Why Is Nothing Made of Atoms? — auto
+2026-07-13 08:25:34 | INFO     | [✓] Quantum Immortality: Could We Never Die? — auto
+2026-07-13 08:25:34 | INFO     | [✓] Is the Human Era in Science Coming to an End? — auto
+2026-07-13 08:25:34 | INFO     | [✓] WE'RE IN A SIMULATION! No, we're not! — auto
+2026-07-13 08:25:34 | INFO     | [✓] Why is the universe so finely tuned? Is it coincidence? Or design? — auto
+2026-07-13 08:25:34 | INFO     | [✓] How would an object moving at the speed of light appear in a photograph? — auto
+2026-07-13 08:25:34 | INFO     | [✓] Is the Mystery of 3I/ATLAS Being Solved? The Dark Forest Hypothesis — auto
+2026-07-13 08:25:35 | INFO     | [✓] Did NASA Declare an Emergency? What is a Planetary Defense System? — auto
+2026-07-13 08:25:35 | INFO     | [✓] Physicists Set a Date for the End of the Universe! Is Dark Energy Weakening? — auto
+2026-07-13 08:25:35 | INFO     | [✓] Why Do Brain Waves Increase at the Moment of Death? — auto
+2026-07-13 08:25:35 | INFO     | [✓] Scientists Create a Visible Time Crystal — auto
+2026-07-13 08:25:35 | INFO     | [✓] Has a Quantum Link Between the Universe and Life Been Discovered? — auto
+2026-07-13 08:25:35 | INFO     | [✓] What Was Before the Big Bang? | Quantum Cosmology Explained — manual
+2026-07-13 08:25:35 | INFO     | [✓] Do Black Holes Destroy Information? The Quantum Answer — auto
+2026-07-13 08:25:35 | INFO     | [✓] Galaxy of Eternity: The Black Hole That Broke the Rules of the Universe — auto
+2026-07-13 08:25:35 | INFO     | [✓] The Strangest Interpretation of Quantum Physics: The Multiverse — auto
+2026-07-13 08:25:35 | INFO     | [✓] Does Our Universe Have a Symmetrical Twin? The Mirror Universe Theory — auto
+2026-07-13 08:25:35 | INFO     | [✓] Kuantum Bilgisayarlar Gelecekten Bilgi mi Alıyor? — auto
+2026-07-13 08:25:36 | INFO     | [✓] Big Bang 2 Kez mi Oldu? KARANLIK BÜYÜK PATLAMA! — auto
+2026-07-13 08:25:36 | INFO     | [✓] Bu Yapay Zeka Ne Düşündüğünüzü Biliyor! — auto
+2026-07-13 08:25:36 | INFO     | [✓] Bilinç Oluşumunun Sırrı Çözüldü Mü? — auto
+2026-07-13 08:25:36 | INFO     | [✓] Has Quantum Theory of Mind Been Proven? — auto
+2026-07-13 08:25:36 | INFO     | [✓] Hintli Bilim İnsanının İnanılmaz Nobel Hikayesi! — auto
+2026-07-13 08:25:36 | INFO     | [✓] Enceladus'ta Yaşam mı Keşfedildi? — auto
+2026-07-13 08:25:36 | INFO     | [✓] Evrenin Gizemli Sesleri! Bu Videoyu Kulaklıkla İzleyin! — auto
+2026-07-13 08:25:36 | INFO     | [✓] NASA: Dünya'nın Çevresinde Gizemli Güç Keşfedildi! — auto
+2026-07-13 08:25:36 | INFO     | [✓] Gezegenler Depremleri Tetikleyebilir mi? Güncel Araştırmalar ve Örnekler — auto
+2026-07-13 08:25:37 | INFO     | [✓] Mars'ta Okyanus Büyüklüğünde Su Rezervi Keşfedildi! — auto
+2026-07-13 08:25:37 | INFO     | [✓] Quantum Detectors Could Discover Dark Matter! — auto
+2026-07-13 08:25:37 | INFO     | [✓] Işık Hızını Aşan Tek Şey Bu! — auto
+2026-07-13 08:25:37 | INFO     | [✓] Could the universe be a "GIANT BRAIN"? — auto
+2026-07-13 08:25:37 | INFO     | [✓] Einstein gerçekten hatalı mıydı? | Kozmolojik Sabit ve Karanlık Enerji — auto
+2026-07-13 08:25:37 | INFO     | [✓] Karadeliklerden 5 Önemli Ders — auto
+2026-07-13 08:25:37 | INFO     | [✓] Uykusunda Resim Yapan Adam — auto
+2026-07-13 08:25:37 | INFO     | [✓] TEKNOLOJİK YALNIZLIK! — manual
+2026-07-13 08:25:37 | INFO     | [✓] Yapay Zeka Çin'deki Depremleri Doğru Tahmin Etti! — auto
+2026-07-13 08:25:38 | INFO     | [✓] Yaşlandıkça Zaman Neden Daha Hızlı Akar? — auto
+2026-07-13 08:25:38 | INFO     | [✓] İnsan Yapay Zekayı Yenebilir mi? Einstein'ın Öngörüsü ve Gerçek Savaş! — auto
+2026-07-13 08:25:38 | INFO     | [✓] Uzaylılar yapay zeka olabilir mi? Fermi Paradoksu Çözümü — auto
+2026-07-13 08:25:38 | INFO     | [✓] ChatGPT-4o'da her şey var! AMA "o" YOK! — auto
+2026-07-13 08:25:38 | INFO     | [✓] Blok Zinciri Yaşamın Kökenine Işık Tutabilir mi? — auto
+2026-07-13 08:25:38 | INFO     | [✓] Simülasyon Teorisine ironik bir bakış! OUR ARK — auto
+2026-07-13 08:25:38 | INFO     | [✓] Is the universe a reflection of our minds? The solipsism approach — auto
+2026-07-13 08:25:38 | INFO     | [✓] Ünlü elbise sorusuna bir de böyle bakın! Neden farklı renk görüyoruz? — auto
+2026-07-13 08:25:38 | INFO     | [✓] Dünyanın en büyük canlısı bize ne öğretiyor? — auto
+2026-07-13 08:25:39 | INFO     | [✓] Can we go to the stars with WARP DRIVE? — manual
+2026-07-13 08:25:39 | INFO     | [✓] Öncü Depremler Anlaşılabilir Mi? #deprem  #bilim — auto
+2026-07-13 08:25:39 | INFO     | [✓] 70 Yıldır Zamanı Geri Almaya Çalışan Adam — auto
+2026-07-13 08:25:39 | INFO     | [✓] Amazon'da Büyük Tehlike! Yunuslar Neden Ölüyor? — manual
+2026-07-13 08:25:39 | INFO     | [✓] ÖNCÜ DEPREMLER Erken Uyarı Verir mi? Tarihten Örnekler ve Araştırmalar — auto
+2026-07-13 08:25:39 | INFO     | [✓] Erteleme hastalığından nasıl kurtuldum? — auto
+2026-07-13 08:25:39 | INFO     | [✓] Are There Limits to Infinity? | The Birth of the Apple in the Box — manual
+2026-07-13 08:25:39 | INFO     | [✓] Ahtapotlar zaman yolculuğu yapabilir mi? | Einstein'ın teorisine farklı bir bakış! — auto
+2026-07-13 08:25:39 | INFO     | [✓] Japonya Neden NÜKLEER ATIK Suyu Okyanusa Boşaltıyor? — auto
+2026-07-13 08:25:39 | INFO     | [✓] Bu sanat eseri bize nefes hakkında ne öğretiyor? — auto
+2026-07-13 08:25:39 | INFO     | [✓] Finlandiya'daki bu okul bildiklerimizden çok farklı! — auto
+2026-07-13 08:25:40 | INFO     | [✓] Dünyada su gerçekten tükeniyor mu? — auto
+2026-07-13 08:25:40 | INFO     | [✓] What did the man who had a near-death experience see? | FILM STRIP THEORY — auto
+2026-07-13 08:25:42 | INFO     | Tamamlandı. Toplam=62 Başarılı=62 Başarısız=0 Süre=9.5sn

@@ -1,0 +1,187 @@
+Başlık
+Yapay Zeka Çin'deki Depremleri Doğru Tahmin Etti!
+
+URL
+https://www.youtube.com/watch?v=N2tzrKor7fo
+
+Video ID
+N2tzrKor7fo
+
+Yayın Tarihi
+bilinmiyor
+
+Transkript
+kimilerine göre büyük bir fırsat
+kimilerine göre ise büyük bir tehdit
+tahmin ettiğiniz gibi yapay zekadan
+bahsediyorum Ama bu videonun kapağından
+da Anlayacağınız üzere konu bu kez
+farklı birazdan detaylarıyla
+bahsedeceğim Ama dedim ya Dünya Yapay
+Zeka konusunda ikiye bölünmüş durumda
+faydalı bulanlar kadar tehdit olarak
+görenler de var ki haksız da sayılmazlar
+mesela on binlerce kişi şimdiden Yapay
+Zeka yüzünden işsiz kaldı bu
+tehditlerden Sadece biri belki de en
+masumu en üç senaryolardan biri ise
+malumunuz robotların Gelecekte her şeyi
+ele geçirip insanlığı yok edeceği Fikri
+zaten Bilim kurgu filmlerinde de
+sıklıkla rastladığımız bir senaryo bu
+Peki ya milyonlarca kişiyi işsiz
+bırakacağı söylenen Hatta insanlığı yok
+edeceğine inanılan Yapay Zeka günün
+birinde milyonlarca insanın ölümünü
+engelleyebilir mi Örneğin depremleri
+tahmin edebilir
+mi bilimsel farkındalığımızı artırmak
+adına her hafta bir konuyu ele alıyorum
+bu videoyu beğenerek katkı sağlayabilir
+daha fazla bilim hikayesinden haberdar
+olmak için abone olup bildirimleri
+açabilirsiniz Yapay Zeka en basit
+tanımıyla büyük miktarda verileri hızlı
+bir şekilde tarayıp analiz eden ve
+makine öğrenimi ile birlikte sürekli
+gelişen bir sistem tıpkı bir dedektif
+gibi birçok ipucunu bir araya getiriyor
+ve bundan mümkün olan en uygun sonucu
+çıkarıyor günlük hayatımızda
+kullandığımız birçok uygulamada bu
+şekilde çalışıyor Örneğin chat gpt gibi
+sohbet botları kullanıcıların sorularına
+cevap verirken büyük miktarda Metin
+verisini analiz ediyor ve en uygun
+cevapları üretmeyi amaçlıyor Peki Yapay
+Zeka depremler için de aynı şeyi yapamaz
+mı yani Sismik aktiviteleri geçmiş
+depremlerin verilerini analiz eden bir
+Algoritma oluştursak depremleri Önceden
+tahmin edemez miyiz Şu an için elimizde
+deprem erken uyarı sistemleri gibi bazı
+araçlar var Bunlar bilindiği gibi deprem
+başladıktan sonra telefonlar Ar ıyla
+sinyal iletiyor bu sinyal deprem
+dalgalarından daha hızlı hareket ettiği
+için biz Saniyeler öncesinden de olsa
+deprem uyarısı alabiliyoruz Ancak bu
+sistemler hala yeterli değil Çünkü her
+zaman doğru sonucu vermiyor Üstelik
+zaten başlamış olan bir depremin
+uyarısını aldığımız için önlem alma
+konusunda da çok kısa bir vaktimiz
+kalıyor Elbette depremde Saniyeler bile
+çok önemli ama Özellikle büyük
+depremleri günler öncesinden tahmin
+edebilseydik Hiç de fena olmazdı
+herhalde yapay zekanın depremleri tahmin
+edebilme konusund bilim insanları çok
+uzun süredir çalışmalar yürütüyor ve
+Nihayet tünelin ucu yavaş yavaş
+görünmeye başladı Amerika'da Texas
+üniversitesinden bir grup araştırmacı
+Çin'de bir bölgedeki depremleri tahmin
+etmek için bir Yapay Zeka modeli
+kullandı ve çok önemli sonuçlar elde
+etti bakın sonuçlar Gerçekten inanılmaz
+birazdan detaylarıyla tüm verileri
+paylaşacağım ama böyle bir haberin
+Türkiye'de pek Gündem olmamasına Ben hem
+çok şaşırdım hem de üzüldüm malum deprem
+ülkesiyiz yakın bir zamanda da
+tarihimizin en büyük felaketlerinden
+birini atlattık dolayısıyla böyle
+konulara karşı daha hassas olmamız
+gerektiğini düşünüyorum Neyse bu apayrı
+bir konu Ama şimdi biz gelelim Çin'deki
+o araştırmanın sonuçlarına araştırma
+ekibi makine öğrenmesi prensibiyle
+oluşturulan algoritmayı bölgedeki 5
+yıllık Sismik kayıtlarla eğitti ve
+mevcut Sismik aktiviteye dayanarak
+yaklaşan depremleri tahmin etmeye
+çalıştı elde edilen bulgular bulletin of
+theological
+of America dergisinde yayınlandı
+sonuçlar çok şaşırtıcı ve tahmin
+ettiğinizden çok daha başarılı Algoritma
+7 aylık sürede ve 320 kilometrelik alan
+içinde küçük ve orta ölçekli 14 depremi
+doğru tahmin etti buna karşın sadece bir
+depremi kaçırdı ve 8 kere de Yanlış
+alarm verdi yani depremleri % 70
+doğruluk oranıyla tahmin eden bir yapay
+zekadan bahsediyoruz Hem de öyle 5-1
+saniye öncesinden değil tam bir hafta
+önceden yapabildi bu tahminleri ve
+sadece 5 yıllık veriyle bu tarz
+çalışmalarla Önümüzdeki dönemde daha
+gelişmiş algoritmalarla Eminim çok daha
+verimli sonuçlar alabileceğiz ve günün
+birinde büyük depremleri Yapay Zeka
+sayesinde doğru tahmin edebileceğiz
+büyük deprem deyince de akla hemen
+Marmara depremi geliyor tabii uzmanların
+bu konuda farklı görüşleri var Ben bu
+videoda Hepsine tek tek değinmeye ama
+olabilecek en kötü senaryoyu düşünüp
+hazırlıklı olmamız gerekiyor arkadaşlar
+Bundan başka çaremiz yok ve bu hazırlık
+evresinde de bilimin ve teknolojinin
+bize sunduğu imkanları sonuna kadar
+kullanmak gerekiyor Ben tabii Çin'deki
+bu araştırmayı duyunca Türkiye'de de
+acaba benzer çalışmalar yapılıyor mu
+diye şöyle bir araştırdım geçtiğimiz yıl
+uplight science adlı bir dergide
+yayınlanan şöyle bir makaleye ulaştım
+İstanbul Aydın Üniversitesi ve istinya
+Üniversitesi'nden araştırmacılar
+Düzce'de 1990 ile 2022 yılları arasında
+meydana gelen depremlerin Sismik
+verilerini kullanmışlar rnn adı verilen
+tekrarlayan sinira modelini bu verilerle
+eğitmiş Buna ek olarak ayın dünyaya olan
+uzaklığı ve depremlerin b ve D
+katsayıları yani deprem aktivitelerinin
+yoğunluğunu ve zaman içerisindeki
+değişimini de modele dahil etmişler 2022
+yılının Kasım ve Aralık aylarında
+meydana gelen depremlerle yapılan
+testlere göre bu model depremleri %
+58.90 75.300
+diye düşünmüş olabilirsiniz ama maalesef
+bu o kadar da kolay değil Çünkü bu tür
+yapay zekaların kullanımı beraberinde
+birçok zorluğu da getiriyor öncelikle bu
+sistemlerin geliştirilmesi ve
+uygulanması oldukça maliyetli büyük
+miktarda veri toplamak bu verileri
+işlemek ve sürekli güncellemeler yapmak
+gerekiyor Bunun için de gelişmiş donanım
+ve yazılım altyapısına ihtiyaç var
+Ayrıca Bu modellerin Eğitimi ve
+doğrulanması da ciddi bir zaman
+gerektiriyor her bölgenin kendine özgü
+Sismik özellikleri olduğu için tüm
+modelleri ayrı ayrı etmek gerekiyor
+özellikle Kuzey Anadolu Fay Hattı gibi
+büyük ve karmaşık Sismik yapıları doğru
+analiz etmek için çok daha fazla veriye
+ve gelişmiş algoritmalara ihtiyaç var
+zor ama imkansız değil bu tür yapay zeka
+modellerinin uygulanması için hükümetler
+akademik kurumlar ve özel sektör
+arasında bir işbirliği gerekiyor Çünkü
+bu tarz projelerin hayata geçirilmesi
+uzun vadeli koordinasyon ve planlama
+gerektiren bir durum elbette her
+teknolojide olduğu gibi yapay zekanın da
+riskleri var Ancak o riskleri doğru
+yönetebilirsiniz fırsatlar sunabilir
+yani Yapay Zeka doğru kullanıldığında
+insanlığı yok eden bir güç olmak yerine
+gelecek nesillerin en büyük kurtarıcısı
+olabilir
+[Müzik]
